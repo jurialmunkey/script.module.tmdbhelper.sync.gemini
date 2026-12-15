@@ -19,7 +19,15 @@ msgstr ""
 
 msgctxt "#32000"
 msgid "Gemini API"
-msgstr "Gemini API"
+msgstr "Gemini-API"
+
+msgctxt "#32001"
+msgid "API key"
+msgstr "API-Schlüssel"
+
+msgctxt "#32002"
+msgid "Get an API key from https://aistudio.google.com/app/api-keys"
+msgstr "Hole dir einen API-Schlüssel unter https://aistudio.google.com/app/api-keys"
 
 msgctxt "#32149"
 msgid "Gemini AI"
